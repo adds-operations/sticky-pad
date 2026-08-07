@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StickyPad — Note</title>
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="widget-card">
+    <!-- Drag bar -->
+    <div class="drag-bar">
+      <img src="../../assets/icon.png" class="app-logo" alt="Logo">
+      <button id="btn-close" class="close-btn" style="-webkit-app-region: no-drag" title="Close"></button>
+    </div>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <button class="toolbar-btn" data-command="bold" title="Bold"></button>
+        <button class="toolbar-btn" data-command="italic" title="Italic"></button>
+        <button class="toolbar-btn" data-command="underline" title="Underline"></button>
+        <button class="toolbar-btn" data-command="strikeThrough" title="Strikethrough"></button>
+        <button class="toolbar-btn" data-command="insertUnorderedList" title="Bullet List"></button>
+        <button class="toolbar-btn" data-command="highlight" title="Highlight"></button>
+      </div>
+      <div class="toolbar-right">
+        <button id="btn-new-note" class="toolbar-btn new-note-btn" title="New Note"></button>
+      </div>
+    </div>
+
+    <!-- Note content -->
+    <input type="text" id="note-title" class="title-input" placeholder="Title">
+    <div class="divider"></div>
+    <div id="note-content" class="note-editor" contenteditable="true"></div>
+
+    <!-- Bottom bar -->
+    <div class="bottom-bar">
+      <span id="status-text" class="status-text">Ready</span>
+    </div>
+  </div>
+
+  <script src="../shared/icons.js"></script>
+  <script src="widget.js"></script>
+</body>
+</html>
